@@ -1,0 +1,57 @@
+[
+  {
+    "type": "mcq",
+    "question": "What does HTML stand for?",
+    "options": [
+      "Hyper Text Markup Language",
+      "High Tech Modern Language",
+      "Home Tool Markup Language",
+      "Hyperlinks and Text Markup Language"
+    ],
+    "answer": "Hyper Text Markup Language"
+  },
+  {
+    "type": "truefalse",
+    "question": "JavaScript and Java are the same programming language.",
+    "options": ["True", "False"],
+    "answer": "False"
+  },
+  {
+    "type": "mcq",
+    "question": "Which language is used for styling web pages?",
+    "options": [
+      "HTML",
+      "JavaScript",
+      "CSS",
+      "Python"
+    ],
+    "answer": "CSS"
+  },
+  {
+    "type": "fillblank",
+    "question": "The <___> tag is used to create a hyperlink in HTML.",
+    "answer": "a"
+  },
+  {
+    "type": "truefalse",
+    "question": "CSS stands for Cascading Style Sheets.",
+    "options": ["True", "False"],
+    "answer": "True"
+  },
+  {
+    "type": "fillblank",
+    "question": "To declare a constant in JavaScript, use the keyword: ___",
+    "answer": "const"
+  },
+  {
+    "type": "mcq",
+    "question": "What does DOM stand for in JavaScript?",
+    "options": [
+      "Document Object Model",
+      "Data Object Model",
+      "Desktop Object Manager",
+      "Digital Output Mode"
+    ],
+    "answer": "Document Object Model"
+  }
+]

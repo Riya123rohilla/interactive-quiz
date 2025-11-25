@@ -1,0 +1,17 @@
+[
+  {
+    "question": "Which tag creates a hyperlink?",
+    "options": ["<link>", "<a>", "<href>", "<p>"],
+    "answer": "<a>"
+  },
+  {
+    "question": "Which keyword is used to declare variables?",
+    "options": ["var", "let", "const", "All"],
+    "answer": "All"
+  },
+  {
+    "question": "What is DOM?",
+    "options": ["Data Object Mode", "Document Object Model", "Desktop Open Model", "None"],
+    "answer": "Document Object Model"
+  }
+]

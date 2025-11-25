@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Quiz Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="entryPage" class="page">
+    <div class="container">
+      <h1>🎯 Interactive Quiz</h1>
+      <p class="subtitle">Test Your Knowledge!</p>
+      <button id="startBtn" class="btn-primary">Start Quiz</button>
+    </div>
+  </div>
+
+  <div id="quizPage" class="page hidden">
+    <div class="container">
+      <div class="quiz-header">
+        <p id="questionNumber">Question 1 of 5</p>
+      </div>
+      
+      <div id="quizBox">
+        <h2 id="question">Loading question...</h2>
+        <div id="options"></div>
+      </div>
+
+      <button id="nextBtn" class="btn-primary">Next</button>
+    </div>
+  </div>
+
+  <div id="resultPage" class="page hidden">
+    <div class="container">
+      <h1>🎉 Quiz Completed!</h1>
+      <p class="message">Great job!</p>
+      <div id="scoreDisplay">
+        <p id="finalScore">Your Score: 0 / 5</p>
+      </div>
+      <button id="restartBtn" class="btn-primary">Restart Quiz</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
